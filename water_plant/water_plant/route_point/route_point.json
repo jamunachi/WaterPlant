@@ -1,0 +1,27 @@
+{
+  "doctype": "DocType",
+  "name": "Route Point",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 1,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "latitude",
+      "label": "Latitude",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "longitude",
+      "label": "Longitude",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "sequence",
+      "label": "Sequence",
+      "fieldtype": "Int"
+    }
+  ],
+  "permissions": [],
+  "allow_rename": 0
+}

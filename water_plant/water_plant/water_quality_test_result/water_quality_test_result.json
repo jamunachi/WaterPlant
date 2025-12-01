@@ -1,0 +1,73 @@
+{
+  "doctype": "DocType",
+  "name": "Water Quality Test Result",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "plant",
+      "label": "Plant",
+      "fieldtype": "Link",
+      "options": "Water Treatment Plant"
+    },
+    {
+      "fieldname": "treatment_line",
+      "label": "Treatment Line",
+      "fieldtype": "Link",
+      "options": "Treatment Line"
+    },
+    {
+      "fieldname": "template",
+      "label": "Template",
+      "fieldtype": "Link",
+      "options": "Water Quality Test Template"
+    },
+    {
+      "fieldname": "sample_point",
+      "label": "Sample Point",
+      "fieldtype": "Select",
+      "options": "Raw Water\\nPermeate\\nProduct Tank\\nFilling Line\\nMarket Sample\\nOther"
+    },
+    {
+      "fieldname": "sample_datetime",
+      "label": "Sample Datetime",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "tested_by",
+      "label": "Tested By",
+      "fieldtype": "Link",
+      "options": "Employee"
+    },
+    {
+      "fieldname": "linked_batch",
+      "label": "Linked Production Shift",
+      "fieldtype": "Link",
+      "options": "Production Shift"
+    },
+    {
+      "fieldname": "overall_status",
+      "label": "Overall Status",
+      "fieldtype": "Select",
+      "options": "Pass\\nFail\\nPending"
+    },
+    {
+      "fieldname": "parameters",
+      "label": "Parameters",
+      "fieldtype": "Table",
+      "options": "Water Quality Result Parameter"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

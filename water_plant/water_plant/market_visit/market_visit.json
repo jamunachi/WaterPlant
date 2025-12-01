@@ -1,0 +1,116 @@
+{
+  "doctype": "DocType",
+  "name": "Market Visit",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "visit_datetime",
+      "label": "Visit Datetime",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "salesman",
+      "label": "Salesman",
+      "fieldtype": "Link",
+      "options": "Salesman"
+    },
+    {
+      "fieldname": "outlet",
+      "label": "Outlet",
+      "fieldtype": "Link",
+      "options": "Outlet"
+    },
+    {
+      "fieldname": "route",
+      "label": "Route",
+      "fieldtype": "Link",
+      "options": "Route"
+    },
+    {
+      "fieldname": "beat_plan",
+      "label": "Beat Plan",
+      "fieldtype": "Link",
+      "options": "Beat Plan"
+    },
+    {
+      "fieldname": "check_in_time",
+      "label": "Check In Time",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "check_out_time",
+      "label": "Check Out Time",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "check_in_lat",
+      "label": "Check-in Latitude",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "check_in_lng",
+      "label": "Check-in Longitude",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "distance_from_geofence",
+      "label": "Distance From Geofence (m)",
+      "fieldtype": "Float",
+      "read_only": 1
+    },
+    {
+      "fieldname": "geofence_status",
+      "label": "Geofence Status",
+      "fieldtype": "Select",
+      "options": "Inside\\nOutside\\nNot Checked",
+      "read_only": 1
+    },
+    {
+      "fieldname": "order_created",
+      "label": "Order Created",
+      "fieldtype": "Check",
+      "default": 0
+    },
+    {
+      "fieldname": "erpnext_sales_order",
+      "label": "ERPNext Sales Order",
+      "fieldtype": "Link",
+      "options": "Sales Order"
+    },
+    {
+      "fieldname": "erpnext_sales_invoice",
+      "label": "ERPNext Sales Invoice",
+      "fieldtype": "Link",
+      "options": "Sales Invoice"
+    },
+    {
+      "fieldname": "notes",
+      "label": "Notes",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "images",
+      "label": "Images",
+      "fieldtype": "Attach Image"
+    },
+    {
+      "fieldname": "visit_items",
+      "label": "Visit Items",
+      "fieldtype": "Table",
+      "options": "Market Visit Item"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

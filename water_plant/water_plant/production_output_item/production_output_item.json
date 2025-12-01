@@ -1,0 +1,40 @@
+{
+  "doctype": "DocType",
+  "name": "Production Output Item",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 1,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "item",
+      "label": "Item",
+      "fieldtype": "Link",
+      "options": "Item"
+    },
+    {
+      "fieldname": "qty",
+      "label": "Qty",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "uom",
+      "label": "UOM",
+      "fieldtype": "Link",
+      "options": "UOM"
+    },
+    {
+      "fieldname": "warehouse",
+      "label": "Warehouse",
+      "fieldtype": "Link",
+      "options": "Warehouse"
+    },
+    {
+      "fieldname": "batch_no",
+      "label": "Batch No",
+      "fieldtype": "Data"
+    }
+  ],
+  "permissions": [],
+  "allow_rename": 0
+}

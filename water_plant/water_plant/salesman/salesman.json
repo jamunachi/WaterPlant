@@ -1,0 +1,53 @@
+{
+  "doctype": "DocType",
+  "name": "Salesman",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "employee",
+      "label": "Employee",
+      "fieldtype": "Link",
+      "options": "Employee"
+    },
+    {
+      "fieldname": "user",
+      "label": "User",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "mobile_number",
+      "label": "Mobile Number",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "default_vehicle",
+      "label": "Default Vehicle",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "assigned_routes",
+      "label": "Assigned Routes",
+      "fieldtype": "Table",
+      "options": "Salesman Route"
+    },
+    {
+      "fieldname": "disabled",
+      "label": "Disabled",
+      "fieldtype": "Check"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

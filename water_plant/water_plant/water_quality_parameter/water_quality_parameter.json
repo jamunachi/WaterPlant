@@ -1,0 +1,51 @@
+{
+  "doctype": "DocType",
+  "name": "Water Quality Parameter",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "parameter_name",
+      "label": "Parameter Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "uom",
+      "label": "UOM",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "min_acceptable",
+      "label": "Min Acceptable",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "max_acceptable",
+      "label": "Max Acceptable",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "regulatory_limit",
+      "label": "Regulatory Limit",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "is_microbiological",
+      "label": "Is Microbiological",
+      "fieldtype": "Check"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

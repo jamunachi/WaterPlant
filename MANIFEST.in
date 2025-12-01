@@ -1,0 +1,6 @@
+
+include MANIFEST.in
+include pyproject.toml
+include requirements.txt
+include README.md
+recursive-include water_plant *.py *.json *.html *.css *.js *.txt *.md

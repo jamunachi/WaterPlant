@@ -1,0 +1,34 @@
+{
+  "doctype": "DocType",
+  "name": "Beat Plan Outlet",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 1,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "outlet",
+      "label": "Outlet",
+      "fieldtype": "Link",
+      "options": "Outlet"
+    },
+    {
+      "fieldname": "sequence",
+      "label": "Sequence",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "planned_time",
+      "label": "Planned Time",
+      "fieldtype": "Time"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Planned\\nVisited\\nSkipped"
+    }
+  ],
+  "permissions": [],
+  "allow_rename": 0
+}

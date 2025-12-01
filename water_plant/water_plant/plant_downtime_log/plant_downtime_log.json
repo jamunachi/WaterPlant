@@ -1,0 +1,70 @@
+{
+  "doctype": "DocType",
+  "name": "Plant Downtime Log",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "plant",
+      "label": "Plant",
+      "fieldtype": "Link",
+      "options": "Water Treatment Plant"
+    },
+    {
+      "fieldname": "treatment_line",
+      "label": "Treatment Line",
+      "fieldtype": "Link",
+      "options": "Treatment Line"
+    },
+    {
+      "fieldname": "from_datetime",
+      "label": "From Datetime",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "to_datetime",
+      "label": "To Datetime",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "duration_minutes",
+      "label": "Duration (min)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Select",
+      "options": "Power Failure\\nRaw Water Issue\\nEquipment Breakdown\\nCIP\\nOther"
+    },
+    {
+      "fieldname": "equipment",
+      "label": "Equipment",
+      "fieldtype": "Link",
+      "options": "Asset"
+    },
+    {
+      "fieldname": "corrective_action",
+      "label": "Corrective Action",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "raised_by",
+      "label": "Raised By",
+      "fieldtype": "Link",
+      "options": "Employee"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

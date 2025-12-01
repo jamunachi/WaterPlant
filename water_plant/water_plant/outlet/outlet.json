@@ -1,0 +1,83 @@
+{
+  "doctype": "DocType",
+  "name": "Outlet",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "customer",
+      "label": "Customer",
+      "fieldtype": "Link",
+      "options": "Customer",
+      "reqd": 1
+    },
+    {
+      "fieldname": "outlet_name",
+      "label": "Outlet Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "sales_area",
+      "label": "Sales Area",
+      "fieldtype": "Link",
+      "options": "Sales Area"
+    },
+    {
+      "fieldname": "route",
+      "label": "Route",
+      "fieldtype": "Link",
+      "options": "Route"
+    },
+    {
+      "fieldname": "outlet_type",
+      "label": "Outlet Type",
+      "fieldtype": "Select",
+      "options": "Home\\nShop\\nOffice\\nInstitution\\nOther"
+    },
+    {
+      "fieldname": "visit_frequency",
+      "label": "Visit Frequency",
+      "fieldtype": "Select",
+      "options": "Daily\\nWeekly\\nTwice Weekly\\nMonthly\\nOn Demand"
+    },
+    {
+      "fieldname": "latitude",
+      "label": "Latitude",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "longitude",
+      "label": "Longitude",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "last_visit_date",
+      "label": "Last Visit Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "credit_limit",
+      "label": "Credit Limit",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "is_active",
+      "label": "Is Active",
+      "fieldtype": "Check",
+      "default": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

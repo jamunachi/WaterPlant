@@ -1,0 +1,64 @@
+{
+  "doctype": "DocType",
+  "name": "Treatment Line Stage",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 1,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "stage_name",
+      "label": "Stage Name",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "sequence",
+      "label": "Sequence",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "stage_type",
+      "label": "Stage Type",
+      "fieldtype": "Select",
+      "options": "Tank\\nFilter\\nMembrane\\nDisinfection\\nFilling\\nOther"
+    },
+    {
+      "fieldname": "equipment",
+      "label": "Equipment",
+      "fieldtype": "Link",
+      "options": "Asset"
+    },
+    {
+      "fieldname": "input_tds_limit",
+      "label": "Input TDS Limit",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "output_tds_limit",
+      "label": "Output TDS Limit",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "flow_min",
+      "label": "Min Flow",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "flow_max",
+      "label": "Max Flow",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "pressure_min",
+      "label": "Min Pressure",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "pressure_max",
+      "label": "Max Pressure",
+      "fieldtype": "Float"
+    }
+  ],
+  "permissions": [],
+  "allow_rename": 0
+}

@@ -1,0 +1,40 @@
+{
+  "doctype": "DocType",
+  "name": "Market Visit Item",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 1,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "item",
+      "label": "Item",
+      "fieldtype": "Link",
+      "options": "Item"
+    },
+    {
+      "fieldname": "qty",
+      "label": "Qty",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "uom",
+      "label": "UOM",
+      "fieldtype": "Link",
+      "options": "UOM"
+    },
+    {
+      "fieldname": "rate",
+      "label": "Rate",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "amount",
+      "label": "Amount",
+      "fieldtype": "Currency",
+      "read_only": 1
+    }
+  ],
+  "permissions": [],
+  "allow_rename": 0
+}

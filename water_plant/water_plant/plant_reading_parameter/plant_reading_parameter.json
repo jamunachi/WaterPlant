@@ -1,0 +1,39 @@
+{
+  "doctype": "DocType",
+  "name": "Plant Reading Parameter",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 1,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "stage",
+      "label": "Stage",
+      "fieldtype": "Link",
+      "options": "Treatment Line Stage"
+    },
+    {
+      "fieldname": "parameter",
+      "label": "Parameter",
+      "fieldtype": "Link",
+      "options": "Water Quality Parameter"
+    },
+    {
+      "fieldname": "value",
+      "label": "Value",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "uom",
+      "label": "UOM",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "remarks",
+      "label": "Remarks",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "permissions": [],
+  "allow_rename": 0
+}

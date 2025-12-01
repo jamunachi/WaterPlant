@@ -1,0 +1,44 @@
+{
+  "doctype": "DocType",
+  "name": "Sales Area",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 1,
+  "fields": [
+    {
+      "fieldname": "sales_area_name",
+      "label": "Sales Area Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "parent_sales_area",
+      "label": "Parent Sales Area",
+      "fieldtype": "Link",
+      "options": "Sales Area"
+    },
+    {
+      "fieldname": "erpnext_territory",
+      "label": "Linked Territory",
+      "fieldtype": "Link",
+      "options": "Territory"
+    },
+    {
+      "fieldname": "is_active",
+      "label": "Is Active",
+      "fieldtype": "Check",
+      "default": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

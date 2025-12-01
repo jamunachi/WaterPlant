@@ -1,0 +1,49 @@
+{
+  "doctype": "DocType",
+  "name": "Plant Reading Log",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "plant",
+      "label": "Plant",
+      "fieldtype": "Link",
+      "options": "Water Treatment Plant"
+    },
+    {
+      "fieldname": "treatment_line",
+      "label": "Treatment Line",
+      "fieldtype": "Link",
+      "options": "Treatment Line"
+    },
+    {
+      "fieldname": "datetime",
+      "label": "Datetime",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "operator",
+      "label": "Operator",
+      "fieldtype": "Link",
+      "options": "Employee"
+    },
+    {
+      "fieldname": "parameters",
+      "label": "Parameters",
+      "fieldtype": "Table",
+      "options": "Plant Reading Parameter"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

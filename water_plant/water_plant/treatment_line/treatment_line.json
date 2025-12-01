@@ -1,0 +1,54 @@
+{
+  "doctype": "DocType",
+  "name": "Treatment Line",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "line_name",
+      "label": "Line Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "plant",
+      "label": "Plant",
+      "fieldtype": "Link",
+      "options": "Water Treatment Plant"
+    },
+    {
+      "fieldname": "designed_capacity_lph",
+      "label": "Designed Capacity (LPH)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "recovery_percentage_design",
+      "label": "Design Recovery %",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "stages",
+      "label": "Stages",
+      "fieldtype": "Table",
+      "options": "Treatment Line Stage"
+    },
+    {
+      "fieldname": "is_active",
+      "label": "Is Active",
+      "fieldtype": "Check",
+      "default": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

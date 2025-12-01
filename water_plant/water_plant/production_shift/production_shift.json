@@ -1,0 +1,110 @@
+{
+  "doctype": "DocType",
+  "name": "Production Shift",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "plant",
+      "label": "Plant",
+      "fieldtype": "Link",
+      "options": "Water Treatment Plant"
+    },
+    {
+      "fieldname": "treatment_line",
+      "label": "Treatment Line",
+      "fieldtype": "Link",
+      "options": "Treatment Line"
+    },
+    {
+      "fieldname": "date",
+      "label": "Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "shift",
+      "label": "Shift",
+      "fieldtype": "Select",
+      "options": "Morning\\nEvening\\nNight"
+    },
+    {
+      "fieldname": "start_time",
+      "label": "Start Time",
+      "fieldtype": "Time"
+    },
+    {
+      "fieldname": "end_time",
+      "label": "End Time",
+      "fieldtype": "Time"
+    },
+    {
+      "fieldname": "operator",
+      "label": "Operator",
+      "fieldtype": "Link",
+      "options": "Employee"
+    },
+    {
+      "fieldname": "total_raw_inlet_liters",
+      "label": "Total Raw Inlet (L)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "total_permeate_liters",
+      "label": "Total Permeate (L)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "total_reject_liters",
+      "label": "Total Reject (L)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "recovery_percentage_actual",
+      "label": "Recovery % (Actual)",
+      "fieldtype": "Float",
+      "read_only": 1
+    },
+    {
+      "fieldname": "power_consumption_kwh",
+      "label": "Power Consumption (kWh)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Draft\\nIn Progress\\nCompleted\\nRejected"
+    },
+    {
+      "fieldname": "stock_entry",
+      "label": "Stock Entry",
+      "fieldtype": "Link",
+      "options": "Stock Entry",
+      "read_only": 1
+    },
+    {
+      "fieldname": "production_output_items",
+      "label": "Production Output",
+      "fieldtype": "Table",
+      "options": "Production Output Item"
+    },
+    {
+      "fieldname": "consumption_items",
+      "label": "Consumption Items",
+      "fieldtype": "Table",
+      "options": "Consumption Item"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

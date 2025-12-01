@@ -1,0 +1,30 @@
+{
+  "doctype": "DocType",
+  "name": "Water Quality Template Parameter",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 1,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "parameter",
+      "label": "Parameter",
+      "fieldtype": "Link",
+      "options": "Water Quality Parameter"
+    },
+    {
+      "fieldname": "stage",
+      "label": "Stage",
+      "fieldtype": "Link",
+      "options": "Treatment Line Stage"
+    },
+    {
+      "fieldname": "required",
+      "label": "Required",
+      "fieldtype": "Check",
+      "default": 1
+    }
+  ],
+  "permissions": [],
+  "allow_rename": 0
+}

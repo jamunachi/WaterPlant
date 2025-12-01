@@ -1,0 +1,51 @@
+{
+  "doctype": "DocType",
+  "name": "Beat Plan",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "date",
+      "label": "Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "salesman",
+      "label": "Salesman",
+      "fieldtype": "Link",
+      "options": "Salesman",
+      "reqd": 1
+    },
+    {
+      "fieldname": "route",
+      "label": "Route",
+      "fieldtype": "Link",
+      "options": "Route"
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Draft\\nPlanned\\nIn Progress\\nCompleted\\nCancelled"
+    },
+    {
+      "fieldname": "planned_outlets",
+      "label": "Planned Outlets",
+      "fieldtype": "Table",
+      "options": "Beat Plan Outlet"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

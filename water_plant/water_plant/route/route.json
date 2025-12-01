@@ -1,0 +1,77 @@
+{
+  "doctype": "DocType",
+  "name": "Route",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 0,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "route_name",
+      "label": "Route Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "sales_area",
+      "label": "Sales Area",
+      "fieldtype": "Link",
+      "options": "Sales Area"
+    },
+    {
+      "fieldname": "default_warehouse",
+      "label": "Default Warehouse",
+      "fieldtype": "Link",
+      "options": "Warehouse"
+    },
+    {
+      "fieldname": "default_salesman",
+      "label": "Default Salesman",
+      "fieldtype": "Link",
+      "options": "Salesman"
+    },
+    {
+      "fieldname": "geofence_type",
+      "label": "Geofence Type",
+      "fieldtype": "Select",
+      "options": "\\nRadius\\nPolygon"
+    },
+    {
+      "fieldname": "center_latitude",
+      "label": "Center Latitude",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "center_longitude",
+      "label": "Center Longitude",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "radius_in_meters",
+      "label": "Radius (m)",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "route_points",
+      "label": "Route Points",
+      "fieldtype": "Table",
+      "options": "Route Point"
+    },
+    {
+      "fieldname": "is_active",
+      "label": "Is Active",
+      "fieldtype": "Check",
+      "default": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "allow_rename": 1
+}

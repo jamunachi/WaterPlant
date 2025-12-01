@@ -1,0 +1,29 @@
+{
+  "doctype": "DocType",
+  "name": "Salesman Route",
+  "module": "Water Plant Management",
+  "custom": 0,
+  "istable": 1,
+  "is_tree": 0,
+  "fields": [
+    {
+      "fieldname": "route",
+      "label": "Route",
+      "fieldtype": "Link",
+      "options": "Route"
+    },
+    {
+      "fieldname": "day_of_week",
+      "label": "Day of Week",
+      "fieldtype": "Select",
+      "options": "Monday\\nTuesday\\nWednesday\\nThursday\\nFriday\\nSaturday\\nSunday"
+    },
+    {
+      "fieldname": "sequence",
+      "label": "Sequence",
+      "fieldtype": "Int"
+    }
+  ],
+  "permissions": [],
+  "allow_rename": 0
+}
